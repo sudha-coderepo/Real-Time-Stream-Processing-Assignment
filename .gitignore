@@ -1,0 +1,24 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PySpark / Local Hadoop Binaries (Downloaded Automatically)
+hadoop/
+
+# Streaming Telemetry Folders
+stream_input/
+
+# Large Raw Datasets (Kaggle Dataset Source files)
+patients_data_with_alerts.csv
+
+# IDEs & System Files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# PDF and Jupyter Notebooks
+*.pdf
+*.ipynb
+.ipynb_checkpoints/
